@@ -1,7 +1,14 @@
 [project]
 name = "gemini-chat-indexer"
 version = "0.1.0"
-description = "Add your description here"
+description = "Fetches the messages and saves them in a database"
 readme = "README.md"
-requires-python = ">=3.12"
-dependencies = []
+requires-python = ">=3.14"
+dependencies = [
+    "alembic>=1.18.4",
+    "dotenv>=0.9.9",
+    "fastapi[standard]>=0.129.0",
+    "psycopg2-binary>=2.9.11",
+    "sqlmodel>=0.0.33",
+    "uvicorn>=0.40.0",
+]
